@@ -1,0 +1,2 @@
+## The license of the JabRef software
+The JabRef software is under the MIT License. In short, JabRef is free to use, even commercially. You can also redistribute and modify JabRef as long as you include the original copyright and license notice in any copy of the software/source.
