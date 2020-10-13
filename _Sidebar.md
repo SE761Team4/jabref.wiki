@@ -35,4 +35,4 @@
 
 ### Assignment Related Content
 * [Meeting Minutes](https://github.com/SE761Team4/jabref/wiki/Meeting-Minutes)
-* [Contributions]   (https://github.com/SE761Team4/jabref/wiki/Contributions)
+* [Contributions](https://github.com/SE761Team4/jabref/wiki/Contributions)
