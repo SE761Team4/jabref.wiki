@@ -34,5 +34,5 @@
 ***
 
 ### Assignment Related Content
-* [Meeting Minutes](https://github.com/SE701Group3/git-brunching/wiki/Meeting-Minutes)
-* [Contributions (Part 2/Group 4)](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Part-2-Contributions)
+* [Meeting Minutes](https://github.com/SE761Team4/jabref/wiki/Meeting-Minutes)
+* [Contributions] (https://github.com/SE761Team4/jabref/wiki/Contributions)
