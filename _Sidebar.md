@@ -14,11 +14,11 @@
 
 ### Architecture
 #### Back End Architecture
-* [High-Level Architecture & Database Schema](https://github.com/SE701Group3/git-brunching/wiki/High-Level-Architecture-&-Database-Schema)
+* [High-Level Architecture](https://github.com/SE761Team4/jabref/wiki/Architecture)
 
 #### Front End Architecture
-* [Product Overview](https://github.com/SE701Group3/git-brunching/wiki/Product-Overview)
-* [Future Work Suggestions](https://github.com/SE701Group3/git-brunching/wiki/Future-Work-Suggestions)
+* [High-Level Architecture](https://github.com/SE761Team4/jabref/wiki/Frontend-High-Level-Architecture)
+* [Future Work Suggestions](https://github.com/SE761Team4/jabref/wiki/Future-Work-Suggestions)
 
 *** 
 
@@ -35,5 +35,4 @@
 
 ### Assignment Related Content
 * [Meeting Minutes](https://github.com/SE701Group3/git-brunching/wiki/Meeting-Minutes)
-* [Team](https://github.com/SE701Group3/git-brunching/wiki/Team)
 * [Contributions (Part 2/Group 4)](https://github.com/SE701ProjectGroup4/git-brunching/wiki/Part-2-Contributions)
