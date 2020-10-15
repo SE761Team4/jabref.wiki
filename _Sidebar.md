@@ -31,5 +31,5 @@
 ***
 
 ### Assignment Related Content
-* [Meeting Attendance](https://github.com/SE761Team4/jabref/wiki/Meeting-Minutes)
+* [Meeting Minutes](https://github.com/SE761Team4/jabref/wiki/Meeting-Minutes)
 * [Contributions](https://github.com/SE761Team4/jabref/wiki/Contributions)
