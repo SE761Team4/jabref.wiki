@@ -20,9 +20,6 @@
 * [High-Level Architecture](https://github.com/SE761Team4/jabref/wiki/Frontend-High-Level-Architecture)
 * [Future Work Suggestions](https://github.com/SE761Team4/jabref/wiki/Future-Work-Suggestions)
 
-*** 
-
-### Testing 
 
 
 ***
