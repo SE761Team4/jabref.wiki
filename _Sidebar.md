@@ -9,6 +9,7 @@
 * [_**Getting Started**_](https://github.com/SE761Team4/jabref/wiki/Running-Locally)
 * [Contributing Guidelines](https://github.com/SE761Team4/jabref/wiki/Contributing-Guidelines)
 * [Git Workflow](https://github.com/SE761Team4/jabref/wiki/Git-Workflow)
+* [Future Work Suggestions](https://github.com/SE761Team4/jabref/wiki/Future-Work-Suggestions)
 
 ***
 
@@ -18,7 +19,6 @@
 
 #### Front End Architecture
 * [High-Level Architecture](https://github.com/SE761Team4/jabref/wiki/Frontend-High-Level-Architecture)
-* [Future Work Suggestions](https://github.com/SE761Team4/jabref/wiki/Future-Work-Suggestions)
 
 
 
